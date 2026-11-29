@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YOUR NAME — Creative Developer</title>
+<meta name="description" content="Placeholder tagline: crafting digital experiences with intent.">
+<meta property="og:title" content="YOUR NAME — Creative Developer"><meta name="theme-color" content="#050507">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#050507;--acc:#6f7bff;--mute:rgba(255,255,255,.55);--line:rgba(255,255,255,.12);--sans:'Inter Tight',system-ui,sans-serif;--serif:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ink);color:#f4f4f6;overflow-x:hidden}html.lenis,html.lenis body{height:auto}
+body{font-family:var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--acc)}a{color:inherit;text-decoration:none}ul{list-style:none}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+section{position:relative;padding:10rem clamp(1.5rem,5vw,3rem)}
+.label{font-size:.75rem;letter-spacing:.35em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:2.5rem}
+.serif{font-family:var(--serif)}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em}.w>span{display:inline-block}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;padding:1.5rem clamp(1.5rem,5vw,3rem);mix-blend-mode:difference;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase}
+nav ul{display:flex;gap:1.5rem}nav a:hover{opacity:.6}
+@media(max-width:600px){nav ul li:nth-child(n+3){display:none}}
+/* hero */
+#hero{height:100svh;min-height:600px;padding-top:0;padding-bottom:2.5rem;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#1a1c3a 0,var(--ink) 65%)}
+#stage{position:absolute;inset:0}#stage canvas{display:block;width:100%;height:100%}
+h1{position:relative;z-index:2;font-weight:800;text-transform:uppercase;line-height:.85;letter-spacing:-.05em;font-size:clamp(3.5rem,17vw,16rem);mix-blend-mode:difference;pointer-events:none}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}h1 .ln span{display:block;transform:translateY(110%)}
+.hero-foot{position:relative;z-index:2;margin-top:2rem;display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;font-size:.9rem;color:var(--mute);opacity:0}
+.hero-foot b{display:block;font:italic 400 1.3rem var(--serif);color:#fff;margin-bottom:.25rem}.hero-foot p{max-width:20rem}
+.scroll{display:flex;gap:.5rem;align-items:center;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}.scroll i{width:1px;height:2.5rem;background:linear-gradient(#fff,transparent);animation:sc 2s infinite}
+@keyframes sc{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* about */
+.big{font:400 clamp(2rem,5vw,4.75rem)/1.05 var(--serif);max-width:64rem}
+.about-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:2.5rem;margin-top:5rem}
+.photo{grid-column:2/6;aspect-ratio:4/5;border-radius:2rem;border:1px solid var(--line);position:relative;overflow:hidden;background:conic-gradient(from 200deg at 50% 60%,#0d0d12,#2b2f6b,#0d0d12,#3b2266,#0d0d12)}
+.photo::after{content:"Your photo here";position:absolute;inset:1.5rem;border:1px solid var(--line);border-radius:1.5rem;backdrop-filter:blur(20px);display:flex;align-items:flex-end;padding:1.5rem;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.about-grid p{grid-column:8/12;align-self:end;font-size:1.15rem;line-height:1.7;color:var(--mute)}
+@media(max-width:800px){.photo,.about-grid p{grid-column:1/-1}}
+/* works */
+.proj{display:grid;grid-template-columns:repeat(12,1fr);gap:2rem;align-items:center;margin-bottom:7rem}
+.pv{grid-column:1/9;aspect-ratio:16/10;border-radius:1.75rem;border:1px solid var(--line);overflow:hidden;position:relative;background:#08080c;box-shadow:0 40px 120px -50px var(--c)}
+.pv>div{position:absolute;inset:0;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}.proj:hover .pv>div{transform:scale(1.1)}
+.pi{grid-column:9/13}.proj:nth-child(even) .pv{grid-column:5/13;order:2}.proj:nth-child(even) .pi{grid-column:1/5}
+.pi .n{font:italic 1.3rem var(--serif);color:var(--c)}
+.pi h3{margin-top:.5rem;font-size:clamp(2.2rem,5vw,3.75rem);font-weight:800;text-transform:uppercase;letter-spacing:-.04em;line-height:1;display:flex;gap:.75rem;align-items:center}
+.pi h3 svg{width:1em;height:1em;flex:none;transition:transform .5s}.proj:hover h3 svg{transform:translate(.4rem,-.4rem)}
+.pi p{margin-top:1.25rem;color:var(--mute)}.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}.tags li{border:1px solid var(--line);border-radius:99px;padding:.25rem .8rem;font-size:.75rem;color:rgba(255,255,255,.7)}
+@media(max-width:800px){.pv,.pi,.proj:nth-child(even) .pv,.proj:nth-child(even) .pi{grid-column:1/-1;order:0}}
+/* art */
+.a1 i{position:absolute;left:50%;top:50%;width:55%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,var(--c) 40%,transparent 70%);filter:blur(14px)}
+.a1::after{content:"";position:absolute;inset:0;opacity:.3;background:repeating-linear-gradient(90deg,transparent 0 39px,#fff3 40px)}
+.a2{display:grid;grid-template-columns:repeat(6,1fr);gap:.5rem;padding:1.5rem}.a2 i{border:1px solid rgba(255,255,255,.2);border-radius:.6rem;transition:background .5s}.a2 i:nth-child(5n+1){background:var(--c);opacity:.8}.proj:hover .a2 i{background:rgba(255,255,255,.08)}.proj:hover .a2 i:nth-child(5n+1){background:var(--c)}
+.a3 i{position:absolute;left:50%;top:50%;aspect-ratio:1;border-radius:50%;border:1px solid var(--c);transition:transform 1s}
+/* expertise */
+.row{overflow:hidden;padding:.6rem 0}.track{display:flex;width:max-content;gap:1rem;animation:l 45s linear infinite}.row.rev .track{animation:r 50s linear infinite}
+@keyframes l{to{transform:translateX(-50%)}}@keyframes r{from{transform:translateX(-50%)}to{transform:none}}
+.track span{white-space:nowrap;border:1px solid var(--line);background:rgba(255,255,255,.03);backdrop-filter:blur(8px);border-radius:99px;padding:.8rem 2rem;font-size:clamp(1.8rem,5vw,3.75rem);font-weight:300;transition:.5s}
+.track span:hover{border-color:var(--acc);background:rgba(111,123,255,.2);box-shadow:0 0 60px -10px var(--acc)}
+#exp{padding-left:0;padding-right:0}#exp .pad{padding:0 clamp(1.5rem,5vw,3rem)}
+/* contact */
+#contact{overflow:hidden;padding-bottom:2.5rem}.glow{position:absolute;left:50%;top:30%;width:60vw;height:60vw;transform:translateX(-50%);border-radius:50%;background:rgba(111,123,255,.2);filter:blur(140px);pointer-events:none}
+.huge{position:relative;transform-origin:left;font-weight:800;text-transform:uppercase;letter-spacing:-.05em;line-height:.85;font-size:clamp(3.5rem,15vw,15rem)}.huge em{font:italic 400 1em var(--serif);text-transform:none;letter-spacing:0;color:rgba(255,255,255,.9)}
+.ctas{position:relative;display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:4rem}
+.btn{display:inline-flex;align-items:center;gap:.7rem;border-radius:99px;padding:1.25rem 2rem;font:500 1rem var(--sans);cursor:pointer;border:1px solid rgba(255,255,255,.25);background:none;color:#fff}.btn.solid{background:#fff;color:var(--ink);border:0}
+.btn svg,.soc svg{width:1em;height:1em}
+footer{position:relative;margin-top:8rem;padding-top:2rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem;font-size:.85rem;color:rgba(255,255,255,.5)}
+footer ul{display:flex;gap:1.5rem}.soc{display:inline-flex;gap:.25rem;align-items:center;transition:color .3s}.soc:hover{color:#fff}
+/* telegram */
+.tg{position:relative;margin-top:7rem;padding:clamp(2rem,5vw,4.5rem);border-radius:2rem;border:1px solid var(--line);overflow:hidden;background:linear-gradient(135deg,rgba(111,123,255,.14),rgba(255,255,255,.02) 60%);backdrop-filter:blur(24px);display:grid;grid-template-columns:1fr auto;gap:2.5rem;align-items:center}
+.tg::before{content:"";position:absolute;right:-8%;top:-40%;width:55%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(111,123,255,.35),transparent 65%);filter:blur(30px);pointer-events:none;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.tg:hover::before{transform:translate(-8%,10%) scale(1.15)}
+.tg-bg{position:absolute;right:2rem;bottom:-2rem;width:clamp(10rem,24vw,20rem);opacity:.06;transform:rotate(-12deg);pointer-events:none;transition:transform 1s cubic-bezier(.16,1,.3,1),opacity .6s}
+.tg:hover .tg-bg{transform:rotate(-4deg) translate(-1rem,-1rem);opacity:.11}
+.tg-info{position:relative}.tg-info .label{margin-bottom:1rem;display:flex;align-items:center;gap:.6rem}.tg-info .label svg{width:1.1rem;height:1.1rem;color:var(--acc)}
+.tg-user{font:400 clamp(3rem,9vw,8rem)/.95 var(--serif);font-style:italic;letter-spacing:-.02em;word-break:break-all}
+.tg-sub{margin-top:1rem;color:var(--mute);max-width:26rem}
+.tg-btn{position:relative;z-index:1;overflow:hidden;display:inline-flex;align-items:center;gap:.9rem;padding:1.5rem 2.5rem;border-radius:99px;background:#fff;color:var(--ink);font:800 .85rem var(--sans);letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;box-shadow:0 20px 60px -20px var(--acc);transition:color .5s,box-shadow .5s}
+.tg-btn::before{content:"";position:absolute;inset:0;background:var(--acc);transform:translateY(101%);transition:transform .6s cubic-bezier(.16,1,.3,1);z-index:-1}
+.tg-btn:hover,.tg-btn:focus-visible{color:#fff;box-shadow:0 25px 80px -15px var(--acc)}.tg-btn:hover::before,.tg-btn:focus-visible::before{transform:none}
+.tg-btn svg{width:1.3rem;height:1.3rem;flex:none;transition:transform .6s cubic-bezier(.16,1,.3,1)}.tg-btn:hover svg{transform:translate(.35rem,-.35rem) rotate(-8deg)}
+@media(max-width:800px){.tg{grid-template-columns:1fr}.tg-btn{justify-content:center;white-space:normal;text-align:center;padding:1.4rem 1.5rem;letter-spacing:.12em}}
+/* cursor */
+#cur{position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px;border-radius:50%;background:#fff;mix-blend-mode:difference;z-index:70;pointer-events:none;display:none}
+@media(hover:hover) and (pointer:fine){#cur{display:block}body.cur,body.cur *{cursor:none!important}}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.track{animation:none}}
+</style>
+</head>
+<body>
+<div id="cur" aria-hidden="true"></div>
+<nav aria-label="Main"><a href="#hero">YOUR NAME</a><ul><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#exp">Skills</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<main>
+<!-- ✏️ EDIT: replace all placeholder text below -->
+<section id="hero">
+  <div id="stage" aria-hidden="true"></div>
+  <h1 aria-label="YOUR NAME"><span class="ln"><span>YOUR</span></span><span class="ln"><span>NAME</span></span></h1>
+  <div class="hero-foot"><p><b>Creative Developer — Designer</b>Placeholder tagline: crafting digital experiences with intent.</p><a href="#about" class="scroll" aria-label="Scroll to about">Scroll <i></i></a></div>
+</section>
+<section id="about">
+  <p class="label">( 01 ) About</p>
+  <h2 class="big" data-reveal>Replace this with your own introduction. Say who you are, what you build and what you care about, in two or three confident sentences.</h2>
+  <div class="about-grid"><div class="photo" role="img" aria-label="Portrait placeholder"></div><p data-reveal>Add a second paragraph about your process, values or background.</p></div>
+</section>
+<section id="work">
+  <p class="label">( 02 ) Selected Works</p>
+  <a class="proj" href="#" style="--c:#6f7bff" data-hover><div class="pv"><div class="a1"><i></i></div></div><div class="pi"><span class="n">01</span><h3>Project One <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg></h3><p>Placeholder description of your first project and your role in it.</p><ul class="tags"><li>Next.js</li><li>WebGL</li><li>GSAP</li></ul></div></a>
+  <a class="proj" href="#" style="--c:#c7ccd6" data-hover><div class="pv"><div class="a2"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="pi"><span class="n">02</span><h3>Project Two <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg></h3><p>Placeholder description of your second project.</p><ul class="tags"><li>React</li><li>TypeScript</li><li>Node</li></ul></div></a>
+  <a class="proj" href="#" style="--c:#a35cff" data-hover><div class="pv"><div class="a3"></div></div><div class="pi"><span class="n">03</span><h3>Project Three <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17 17 7M7 7h10v10"/></svg></h3><p>Placeholder description of your third project.</p><ul class="tags"><li>Three.js</li><li>Tailwind</li><li>Framer</li></ul></div></a>
+</section>
+<section id="exp">
+  <div class="pad"><p class="label">( 03 ) Expertise</p><h2 class="big" data-reveal style="margin-bottom:4rem;font-size:clamp(2rem,4.5vw,4rem)">Tools I use to turn ideas into experiences.</h2></div>
+  <div class="row"><div class="track" data-skills></div></div><div class="row rev"><div class="track" data-skills></div></div>
+</section>
+<section id="contact">
+  <div class="glow"></div><p class="label">( 04 ) Contact</p>
+  <h2 class="huge">Let’s<br><em>talk.</em></h2>
+  <div class="ctas">
+    <a class="btn solid" data-mag href="mailto:zomart291@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>zomart291@gmail.com</a>
+    <button class="btn" data-mag id="copy" type="button" aria-live="polite">Copy email</button>
+  </div>
+  <div class="tg" id="telegram">
+    <svg class="tg-bg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7c-.9.4-.9 1.1-.2 1.3l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.4-2.3 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.700c.3-1.200-.5-1.800-1.400-1.400Zm-3.100 3.400-8.200 7.400-.3 3.300-1.400-4.600 9.200-5.800c.4-.3.800 0 .7.100Z"/></svg>
+    <div class="tg-info">
+      <p class="label"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7c-.9.4-.9 1.1-.2 1.3l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.4-2.3 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.700c.3-1.200-.5-1.800-1.400-1.400Zm-3.100 3.400-8.200 7.400-.3 3.300-1.400-4.600 9.200-5.800c.4-.3.800 0 .7.100Z"/></svg>Telegram · Fastest reply</p>
+      <p class="tg-user">@zhomaf</p>
+      <p class="tg-sub">Have an idea or a project? Write to me directly — it takes one tap.</p>
+    </div>
+    <a class="tg-btn" data-mag data-hover href="https://t.me/zhomaf" target="_blank" rel="noopener noreferrer" aria-label="Contact me on Telegram: @zhomaf">Contact me on Telegram <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7c-.9.4-.9 1.1-.2 1.3l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.4-2.3 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.700c.3-1.200-.5-1.800-1.400-1.400Zm-3.100 3.400-8.200 7.400-.3 3.300-1.400-4.600 9.200-5.800c.4-.3.800 0 .7.100Z"/></svg></a>
+  </div>
+  <footer><ul><li><a class="soc" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li></ul><span>© <span id="y"></span> YOUR NAME</span></footer>
+</section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const EMAIL="zomart291@gmail.com", SKILLS=["Next.js","React","TypeScript","Tailwind CSS","GSAP","Three.js","WebGL","Node.js","Figma","Accessibility","Performance"];
+const $=(s,r=document)=>[...r.querySelectorAll(s)];
+document.getElementById("y").textContent=new Date().getFullYear();
+$("[data-skills]").forEach(t=>t.innerHTML=[...SKILLS,...SKILLS].map(s=>`<span>${s}</span>`).join(""));
+$(".a3").forEach(a=>{for(let i=0;i<4;i++){const e=document.createElement("i");e.style.cssText=`width:${30+i*20}%;opacity:${1-i*.2};transform:translate(-50%,-50%) rotate(${i*20}deg) scaleX(.6)`;a.appendChild(e)}});
+$("[data-reveal]").forEach(el=>{el.setAttribute("aria-label",el.textContent);el.innerHTML=el.textContent.split(" ").map(w=>`<span class="w" aria-hidden="true"><span>${w}&nbsp;</span></span>`).join("")});
+gsap.registerPlugin(ScrollTrigger);
+// Smooth scroll — Lenis driven by GSAP's ticker (single clock)
+const lenis=new Lenis({lerp:.09});lenis.on("scroll",ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+$('a[href^="#"]').forEach(a=>a.addEventListener("click",e=>{const id=a.getAttribute("href");if(id.length>1){e.preventDefault();lenis.scrollTo(id)}}));
+// Entrance
+gsap.timeline({defaults:{ease:"power4.out"}}).to("h1 .ln span",{y:0,duration:1.4,stagger:.15,delay:.2}).to(".hero-foot",{opacity:1,duration:1},"-=.6").from("nav",{opacity:0,duration:1},"<");
+// Scroll effects
+$("[data-reveal]").forEach(el=>gsap.from($(".w>span",el),{yPercent:110,rotate:4,duration:1,ease:"power4.out",stagger:.04,scrollTrigger:{trigger:el,start:"top 85%"}}));
+gsap.to("h1",{yPercent:-25,ease:"none",scrollTrigger:{trigger:"#hero",start:"top top",end:"bottom top",scrub:true}});
+gsap.to("#stage",{scale:1.2,opacity:.2,ease:"none",scrollTrigger:{trigger:"#hero",start:"top top",end:"bottom top",scrub:true}});
+$(".proj").forEach(p=>gsap.from(p,{opacity:0,y:80,duration:1,ease:"power3.out",scrollTrigger:{trigger:p,start:"top 85%"}}));
+gsap.from(".tg",{opacity:0,y:80,duration:1.1,ease:"power3.out",scrollTrigger:{trigger:".tg",start:"top 88%"}});
+gsap.fromTo(".huge",{scale:.7,opacity:.2},{scale:1,opacity:1,ease:"none",scrollTrigger:{trigger:"#contact",start:"top bottom",end:"center center",scrub:true}});
+// Cursor + magnetic
+if(matchMedia("(hover:hover) and (pointer:fine)").matches){
+  document.body.classList.add("cur");const c=document.getElementById("cur"),qx=gsap.quickTo(c,"x",{duration:.25}),qy=gsap.quickTo(c,"y",{duration:.25});
+  addEventListener("mousemove",e=>{qx(e.clientX);qy(e.clientY);gsap.to(c,{scale:e.target.closest("a,button,[data-hover]")?3.2:1,duration:.3,overwrite:"auto"})});
+  $("[data-mag]").forEach(b=>{const x=gsap.quickTo(b,"x",{duration:.6,ease:"elastic.out(1,.4)"}),y=gsap.quickTo(b,"y",{duration:.6,ease:"elastic.out(1,.4)"});
+    b.addEventListener("mousemove",e=>{const r=b.getBoundingClientRect();x((e.clientX-r.left-r.width/2)*.35);y((e.clientY-r.top-r.height/2)*.35)});b.addEventListener("mouseleave",()=>{x(0);y(0)})});
+}
+// Copy email
+const cb=document.getElementById("copy");cb.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(EMAIL);cb.textContent="Copied ✓"}catch{location.href="mailto:"+EMAIL}setTimeout(()=>cb.textContent="Copy email",2000)});
+// 3D hero — liquid metal orb
+(function(){
+  const box=document.getElementById("stage");if(!window.THREE)return;
+  const r=new THREE.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,1.75));box.appendChild(r.domElement);
+  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,50);cam.position.z=5.5;
+  // generated studio environment (no external HDR needed)
+  const cv=document.createElement("canvas");cv.width=512;cv.height=256;const g=cv.getContext("2d");g.fillStyle="#07070c";g.fillRect(0,0,512,256);
+  [[110,70,150,"#6f7bff"],[380,170,130,"#a35cff"],[256,30,90,"#ffffff"],[460,60,60,"#8fa0ff"]].forEach(([x,y,s,c])=>{const gr=g.createRadialGradient(x,y,0,x,y,s);gr.addColorStop(0,c);gr.addColorStop(1,"transparent");g.fillStyle=gr;g.fillRect(0,0,512,256)});
+  const env=new THREE.CanvasTexture(cv);env.mapping=THREE.EquirectangularReflectionMapping;
+  const geo=new THREE.IcosahedronGeometry(1.5,12),base=geo.attributes.position.array.slice();
+  const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:0xcfd3ff,metalness:1,roughness:.14,envMap:env,envMapIntensity:1.6}));sc.add(mesh);
+  let mx=0,my=0;addEventListener("pointermove",e=>{mx=e.clientX/innerWidth*2-1;my=-(e.clientY/innerHeight*2-1)});
+  const size=()=>{const w=box.clientWidth,h=box.clientHeight;r.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix();mesh.scale.setScalar(w<700?.75:1)};size();addEventListener("resize",size);
+  const p=geo.attributes.position,calm=matchMedia("(prefers-reduced-motion:reduce)").matches;let t=0,vis=true;
+  new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(box);
+  gsap.ticker.add((_,dt)=>{if(!vis)return;t+=calm?0:dt/1000;
+    for(let i=0;i<p.count;i++){const x=base[i*3],y=base[i*3+1],z=base[i*3+2],d=1+.14*Math.sin(x*1.6+t*1.3)*Math.cos(y*1.9+t)+.08*Math.sin(z*2.4+t*.8);p.setXYZ(i,x*d,y*d,z*d)}
+    p.needsUpdate=true;geo.computeVertexNormals();
+    mesh.rotation.y+=dt/6000;mesh.rotation.x+=(my*.6-mesh.rotation.x)*.04;mesh.position.x+=(mx*.5-mesh.position.x)*.04;mesh.position.y=Math.sin(t*1.2)*.12;
+    r.render(sc,cam)});
+})();
+</script>
+</body>
+</html>
